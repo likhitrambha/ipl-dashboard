@@ -1,0 +1,26 @@
+.teamCard {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 300px;
+  height: 120px;
+  padding: 20px;
+  margin: 10px 20px;
+  text-align: center;
+  border: solid 1px #ffffff;
+  border-radius: 10px;
+  background-color: #ffffff33;
+  cursor: pointer;
+}
+.teamLink {
+  text-decoration: none;
+  color: #ffffff;
+}
+.teamLogo {
+  width: 60px;
+  height: 60px;
+  margin-right: 20px;
+}
+.teamName {
+  font-size: 24px;
+}

@@ -1,0 +1,37 @@
+.matchCard {
+  width: 300px;
+  height: 500px;
+  background-color: #1e293b;
+  border-radius: 10px;
+  margin: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+.matchLogo {
+  width: 280px;
+  height: 250px;
+  padding: 40px;
+}
+.matchTeamDetails {
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.matchTeamName {
+  font-size: 32px;
+  font-weight: bold;
+}
+.matchStatus {
+  font-size: 24px;
+}
+.matchWon {
+  color: #18ed66;
+}
+.matchLost {
+  color: #e31a1a;
+}

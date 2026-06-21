@@ -1,44 +1,87 @@
+.latestMatchContainer {
+  margin-top: 20px;
+}
+
+.latestMatchHeading {
+  font-size: 24px;
+  font-family: 'Bree Serif';
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
 .latestMatchCard {
-  min-height: 400px;
   background-color: #1e293b;
+  border-radius: 10px;
+  padding: 25px;
   display: flex;
-  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  border-radius: 10px;
-  margin: 10px 0px;
 }
+
 .latestMatchLeft {
-  height: 300px;
-  text-align: left;
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  justify-content: space-evenly;
-  margin: 40px;
 }
+
+.teamName {
+  font-size: 32px;
+  font-family: 'Bree Serif';
+  color: #ffffff;
+  margin: 8px 0;
+}
+
+.matchDate,
+.matchVenue,
+.matchResult {
+  font-size: 18px;
+  color: #ffffff;
+  margin: 4px 0;
+}
+
 .latestMatchCenter {
-  margin: 40px;
-  height: 300px;
   display: flex;
   justify-content: center;
   align-items: center;
 }
+
 .competingTeamLogo {
-  height: 250px;
+  width: 220px;
 }
+
 .latestMatchRight {
-  height: 300px;
-  text-align: right;
   display: flex;
   flex-direction: column;
   align-items: flex-end;
-  justify-content: space-evenly;
-  margin: 40px;
 }
 
-@media (max-width: 577px) {
+.inningsLabel {
+  font-size: 18px;
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  margin: 8px 0 0;
+}
+
+.inningsValue {
+  color: #ffffff;
+  margin: 4px 0;
+}
+
+@media screen and (max-width: 768px) {
+  .latestMatchCard {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .latestMatchCenter {
+    align-self: center;
+    margin: 20px 0;
+  }
+
   .competingTeamLogo {
-    height: 100px;
+    width: 120px;
+  }
+
+  .latestMatchRight {
+    align-items: flex-start;
   }
 }

@@ -1,7 +1,9 @@
 import {Component} from 'react'
 import Loader from 'react-loader-spinner'
+import {Link} from 'react-router-dom'
 import LatestMatch from '../LatestMatch'
 import MatchCard from '../MatchCard'
+import MatchStatistics from '../MatchStatistics'
 import './index.css'
 
 const teamBackgroundColors = {
@@ -74,6 +76,21 @@ class TeamMatches extends Component {
     const {id} = match.params
     const bgClass = teamBackgroundColors[id]
 
+    const wonMatches =
+      teamData.recentMatches?.filter(
+        eachMatch => eachMatch.matchStatus === 'Won',
+      ).length || 0
+
+    const lostMatches =
+      teamData.recentMatches?.filter(
+        eachMatch => eachMatch.matchStatus === 'Lost',
+      ).length || 0
+
+    const drawnMatches =
+      teamData.recentMatches?.filter(
+        eachMatch => eachMatch.matchStatus === 'Drawn',
+      ).length || 0
+
     return (
       <div className={`teamMatchesContainer ${bgClass}`}>
         {isLoading ? (
@@ -82,6 +99,11 @@ class TeamMatches extends Component {
           </div>
         ) : (
           <div className="matchesContainer">
+            <Link to="/">
+              <button type="button" className="backButton">
+                Back
+              </button>
+            </Link>
             <img
               src={teamData.teamBannerUrl}
               alt="team banner"
@@ -95,6 +117,11 @@ class TeamMatches extends Component {
                 <MatchCard key={eachMatch.id} matchDetails={eachMatch} />
               ))}
             </ul>
+            <MatchStatistics
+              won={wonMatches}
+              lost={lostMatches}
+              drawn={drawnMatches}
+            />
           </div>
         )}
       </div>

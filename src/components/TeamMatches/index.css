@@ -12,6 +12,16 @@
   color: #ffffff;
 }
 
+.backButton {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
 /* RCB */
 .rcb {
   background-image: linear-gradient(#a4261d, #1e293b);
